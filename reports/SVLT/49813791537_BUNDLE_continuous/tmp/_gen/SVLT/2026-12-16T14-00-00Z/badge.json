@@ -1,0 +1,6 @@
+{
+  "tier": "CONTINUOUSLY_MONITORED",
+  "label": "SSA · Continuously Monitored",
+  "expires_at_iso": "2026-12-23T14:00:00.713Z",
+  "continuously_monitored": true
+}
